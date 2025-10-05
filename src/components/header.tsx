@@ -11,13 +11,16 @@ export default function Header() {
           <span className="font-headline text-lg font-bold">Portfolio</span>
         </Link>
         <nav className="hidden items-center gap-6 text-sm font-medium md:flex">
-          <Link href="#portfolio" className="transition-colors hover:text-primary">
+          <Link href="/#portfolio" className="transition-colors hover:text-primary">
             Portfolio
           </Link>
-          <Link href="#skills" className="transition-colors hover:text-primary">
+          <Link href="/#skills" className="transition-colors hover:text-primary">
             Skills
           </Link>
-          <Link href="#contact" className="transition-colors hover:text-primary">
+          <Link href="/cv" className="transition-colors hover:text-primary">
+            CV
+          </Link>
+          <Link href="/#contact" className="transition-colors hover:text-primary">
             Contact
           </Link>
         </nav>

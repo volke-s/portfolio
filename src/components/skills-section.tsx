@@ -31,10 +31,10 @@ export default function SkillsSection() {
       <div className="container grid items-start gap-12 px-4 md:grid-cols-2 md:px-6">
         <div className="space-y-4">
           <h2 className="text-3xl font-headline font-bold tracking-tighter sm:text-4xl md:text-5xl">
-            AI-Powered Skills Analysis
+            Skills Analysis
           </h2>
           <p className="text-muted-foreground md:text-xl/relaxed">
-            Upload your resume or CV in PDF format, and our AI will instantly extract and summarize your key skills, offering a quick overview for potential employers.
+            Upload your resume or CV in PDF format offering a quick overview for potential employers.
           </p>
           <div className="mt-6">
             <Button asChild size="lg" className="relative cursor-pointer">
@@ -57,10 +57,10 @@ export default function SkillsSection() {
           <CardHeader>
             <CardTitle className="flex items-center gap-2">
               <Wand2 className="h-5 w-5 text-primary" />
-              <span>Extracted Skills</span>
+              <span>Skills</span>
             </CardTitle>
             <CardDescription>
-              {isLoading ? "Our AI is analyzing your document..." : "A summary of skills identified from your document."}
+              {isLoading ? "Our AI is analyzing your document..." : "A summary of skills identified."}
             </CardDescription>
           </CardHeader>
           <CardContent>
