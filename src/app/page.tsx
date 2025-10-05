@@ -1,3 +1,22 @@
+
+import Header from '@/components/header';
+import HeroSection from '@/components/hero-section';
+import PortfolioSection from '@/components/portfolio-section';
+import SkillsSection from '@/components/skills-section';
+import ContactSection from '@/components/contact-section';
+import Footer from '@/components/footer';
+
 export default function Home() {
-  return <></>;
+  return (
+    <div className="flex min-h-dvh flex-col">
+      <Header />
+      <main className="flex-1">
+        <HeroSection />
+        <PortfolioSection />
+        <SkillsSection />
+        <ContactSection />
+      </main>
+      <Footer />
+    </div>
+  );
 }

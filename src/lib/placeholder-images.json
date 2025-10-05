@@ -1,3 +1,40 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "proj1",
+      "title": "E-Commerce Platform",
+      "description": "A modern, responsive e-commerce site built with Next.js and Tailwind CSS, featuring a complete shopping and checkout experience.",
+      "imageUrl": "https://images.unsplash.com/photo-1682778418613-831773d41d46?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHx3ZWJzaXRlJTIwc2hvcHBpbmd8ZW58MHx8fHwxNzU5NjUzNzUwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "website shopping",
+      "tags": [
+        "Next.js",
+        "React",
+        "E-commerce"
+      ]
+    },
+    {
+      "id": "proj2",
+      "title": "Data Visualization Dashboard",
+      "description": "An analytics dashboard for visualizing complex datasets, created with React and Recharts for interactive charts and graphs.",
+      "imageUrl": "https://images.unsplash.com/photo-1748439146117-31978164865d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxkYXNoYm9hcmQlMjBjaGFydHxlbnwwfHx8fDE3NTk1ODUzMTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dashboard chart",
+      "tags": [
+        "React",
+        "Data Viz",
+        "UI/UX"
+      ]
+    },
+    {
+      "id": "proj3",
+      "title": "Mobile Travel App",
+      "description": "A concept for a travel planning application designed in Figma, focusing on a clean user interface and intuitive user experience.",
+      "imageUrl": "https://images.unsplash.com/photo-1512428559087-560fa5ceab42?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxtb2JpbGUlMjBhcHB8ZW58MHx8fHwxNzU5NTg0NTMxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mobile app",
+      "tags": [
+        "Figma",
+        "Mobile Design",
+        "Prototyping"
+      ]
+    }
+  ]
 }
